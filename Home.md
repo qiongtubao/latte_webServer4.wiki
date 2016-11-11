@@ -1,7 +1,3 @@
-Welcome to the latte_webServer4 wiki!
+# 起步
 
-it's a HTTP framework for node.js
-
-# Installation
-
-[Installation](https://github.com/qiongtubao/latte_webServer4/wiki/Installation)
+[安装](https://github.com/qiongtubao/latte_webServer4/wiki/Installation)

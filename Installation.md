@@ -1,4 +1,4 @@
-在用npm 之前需要安装node.js 版本并没有限制
+使用本库之前需要安装node.js以及npm 对nodejs版本并没有限制
 
 可以去nodejs官网下载:
 

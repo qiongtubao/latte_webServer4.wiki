@@ -1,5 +1,5 @@
 ## 为什么说这是进阶呢？
-### 因为你需要简单了解[json-rpc](https://en.wikipedia.org/wiki/JSON-RPC) ,第2需要配合使用latte_io的前端文件使用
+### 因为你需要简单了解[json-rpc](https://en.wikipedia.org/wiki/JSON-RPC) ,还需要配合使用latte_io的前端文件使用
 
 
 **在你新创建的项目中创建启动文件app.js**

@@ -1,4 +1,5 @@
 在你新创建的项目中创建启动文件app.js
+```js
 var config = {
     port: 8080, //设置端口号
     rpc: {
@@ -24,6 +25,7 @@ server.doSlave(function() {
         server.run();
     });
 });
+```
 
 编写rpc/port.js文件  控制下port
 ```js

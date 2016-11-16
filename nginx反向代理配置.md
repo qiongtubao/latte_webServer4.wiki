@@ -50,7 +50,7 @@ server.doSlave(function() {
 }).call(module.exports);
 ```
 
-nginx配置文件
+nginx配置文件中添加这一段
 ```config
 http {
 	map $http_upgrade $connection_upgrade {
